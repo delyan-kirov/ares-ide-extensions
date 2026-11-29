@@ -15,5 +15,5 @@ languages = ["Ares"]
 # a commit of its own.
 [grammars.ares]
 repository = "https://github.com/delyan-kirov/ares-ide-extensions"
-rev = "8e1c3846b58bfea843c2ff187c3315f63848c8a2"
+rev = "aa65fdaa323f5c7a99a57ff64f176c0e4472000f"
 path = "tree-sitter-ares"
