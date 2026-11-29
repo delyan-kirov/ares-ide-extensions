@@ -124,8 +124,8 @@ module.exports = grammar({
     op_decl: $ => seq($.app, ':', $.expr),
     opt_comma: $ => ',',
     ctx_param: $ => choice(
-      seq('@ctx', '{', $.use_fields, optional($.opt_comma), '}'),
-      seq('@ctx', '{', $.use_fields, 'if', $.expr, '}'),
+      seq('&', '{', $.use_fields, optional($.opt_comma), '}'),
+      seq('&', '{', $.use_fields, 'if', $.expr, '}'),
     ),
     use_fields: $ => choice(
       seq($.names, ':', $.expr),
@@ -260,7 +260,7 @@ module.exports = grammar({
       seq('(', $.expr, ')'),
       seq('(', $.operator_name, ')'),
       seq('(', $.expr, ':', $.expr, ')'),
-      seq('@ctx', '{', $.use_inits, optional($.opt_comma), '}'),
+      seq('&', '{', $.use_inits, optional($.opt_comma), '}'),
       '_',
       $.seq_lit,
       '@Array',

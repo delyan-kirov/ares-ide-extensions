@@ -92,6 +92,10 @@
           "name": "storage.type.function.lambda.ares"
         },
         {
+          "match": "(?<!&)&(?!&)",
+          "name": "keyword.other.directive.ares"
+        },
+        {
           "match": "=>|->",
           "name": "keyword.operator.arrow.ares"
         },
@@ -192,7 +196,7 @@
           "name": "storage.type.ares"
         },
         {
-          "match": "@(main|build|e|run|ctx|private|extern)\\b",
+          "match": "@(main|build|e|run|private|extern)\\b",
           "name": "keyword.other.directive.ares"
         },
         {
